@@ -1,3 +1,5 @@
+![Plateforme de bases de données centralisée](https://repository-images.githubusercontent.com/1159552407/1286b545-f63c-4f2c-a453-5843cd329aab)
+
 # Base de données centralisée
 
 Serveur MariaDB unique pour les applications de la refonte Ouzbek Global : messagerie, Nextcloud, GLPI et webmail, avec un compte dédié par application et un accès réseau réduit au strict nécessaire.
